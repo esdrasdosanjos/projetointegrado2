@@ -1,0 +1,249 @@
+
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7ed;
+    color: #263b3c;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #173e63;
+    padding: 25px 7%;
+    color: white;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 35px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.menu a.ativo {
+    color: #e9c46a;
+    font-weight: bold;
+    border-bottom: 2px solid #e9c46a;
+    padding-bottom: 5px;
+}
+
+.titulo-pagina h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.titulo-pagina p {
+    font-size: 15px;
+    color: #e0e7eb;
+}
+
+/* Seção de pesquisadores */
+
+.pesquisadores {
+    padding: 55px 7%;
+}
+
+.categoria {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.pesquisadores h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Texto de apresentação dos pesquisadores */
+.descricao-pesquisadores {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #687474;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+/* Organização dos cartões */
+
+.lista-pesquisadores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+}
+
+/* Cartão individual */
+
+.card-pesquisador {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    min-height: 190px;
+    border: 1px solid #e8e7df;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease;
+}
+
+.card-pesquisador:hover {
+    transform: translateY(-4px);
+}
+.foto-pesquisador {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.foto-pesquisador img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+/* Informações */
+
+.informacoes {
+    flex: 1;
+}
+
+.informacoes span {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: bold;
+    color: #173e63;
+    background-color: #eaf0f3;
+    padding: 5px 9px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+}
+
+.informacoes h3 {
+    font-size: 19px;
+    margin: 9px 0;
+    color: #173e63;
+}
+
+.informacoes p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #737b77;
+    margin-bottom: 15px;
+}
+
+/* Botão do currículo */
+
+.botao-lattes {
+    display: inline-block;
+    background-color: #173e63;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 11px;
+    transition: background-color 0.3s ease;
+}
+
+.botao-lattes:hover {
+    background-color: #28577f;
+}
+
+/* Adaptação para celulares */
+
+@media (max-width: 700px) {
+
+    .lista-pesquisadores {
+        grid-template-columns: 1fr;
+    }
+
+    .card-pesquisador {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    }
+
+    .foto-pesquisador {
+    width: 85px;
+    }
+
+    .foto-pesquisador img {
+    width: 85px;
+    height: 85px;
+    }
+
+    .cabecalho h1 {
+        font-size: 28px;
+    }
+
+     /* Ajustes do cabeçalho para celulares */
+    .topo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 28px;
+    }
+
+    .rodape {
+        padding: 30px 5%;
+    }
+}
+/* Rodapé da página */
+.rodape {
+    background-color: #173e63;
+    color: white;
+    text-align: center;
+    padding: 35px 7%;
+    margin-top: 50px;
+}
+
+.rodape h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.rodape p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e0e7eb;
+}
+
+.rodape .direitos {
+    margin-top: 15px;
+    font-size: 11px;
+}
