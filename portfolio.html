@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio — GELA</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="portfolio">
+
+
+  <div id="gela-topo"></div>
+
+  <main id="conteudo-principal">
+
+    <!-- ===== Apresentação ===== -->
+    <section class="apresentacao">
+      <h1 class="titulo-pagina">Portfólio</h1>
+      <p class="resumo">Realizações cronológica das leituras, exibições, oficinas e encontros do GELA.</p>
+    </section>
+
+    <!-- ===== Linha do tempo de realizações ===== -->
+    <section class="secao-pagina">
+      <div class="titulo-secao">
+        <p class="sobretitulo"><b>PORTFÓLIO</b></p>
+        <h2 class="titulo-h2">Linha do tempo</h2>
+      </div>
+
+      <!-- Busca e filtros -->
+      <div class="filtros">
+        <div class="filtros-linha">
+          <button class="botao-ordenar" onclick="abrirFecharMenu()">
+            <span>Ordenar por</span>
+            <img src="chevron-baixo.svg" width="24" height="24">
+          </button>
+
+          <button class="chip-filtro" id="chip-filtro" onclick="limparFiltro()">
+            <b id="texto-chip">Mais antigos</b>
+            <img src="limpar.svg" alt="Remover filtro" width="12" height="12">
+          </button>
+        </div>
+
+        <div class="menu-ordenacao" id="menu-ordenacao">
+          <button class="item-menu item-menu-primeiro" onclick="escolherOrdem(0, 'Mais antigos')">Mais antigos</button>
+          <button class="item-menu" onclick="escolherOrdem(1, 'Mais recentes')">Mais recentes</button>
+          <button class="item-menu item-menu-meio" onclick="escolherOrdem(2, 'Em destaque')">Em destaque</button>
+          <button class="item-menu item-menu-ultimo" onclick="escolherOrdem(3, 'Atualizado')">Atualizado</button>
+        </div>
+      </div>
+
+      <!-- Lista de itens -->
+      
+      <div class="linha-do-tempo" id="linha-do-tempo"></div>
+
+      <div class="acoes">
+        <button class="botao-ver-tudo">Ver tudo</button>
+      </div>
+    </section>
+
+  </main>
+
+ 
+  <div id="gela-rodape"></div>
+  <script src="script.js"></script>
+
+  <script type="module" src="js/pagina-interna.js"></script>
+</body>
+</html>

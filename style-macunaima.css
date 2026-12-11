@@ -1,0 +1,387 @@
+
+/* ---------- Apresentação (página Portfólio) ---------- */
+.apresentacao {
+  padding: 52px 64px;
+  background-color: #eaf0ed;
+}
+
+.titulo-pagina {
+  font-size: 287.5%;
+  color: #182f38;
+}
+
+.resumo {
+  max-width: 760px;
+  margin-top: 8px;
+  color: #5a5a57;
+  font-size: 118.75%;
+}
+
+/* ---------- Seções ---------- */
+.secao-pagina {
+  display: flex;
+  flex-direction: column;
+  padding: 64px;
+  background-color: #faf7ef;
+}
+
+.titulo-secao {
+  max-width: 820px;
+}
+
+.sobretitulo {
+  color: #4f6269;
+  font-size: 68.75%;
+}
+
+.titulo-h2 {
+  margin-top: 16px;
+  color: #182f38;
+  font-size: 200%;
+}
+
+/* ---------- Filtros ---------- */
+.filtros {
+  margin-top: 28px;
+}
+
+.filtros-linha {
+  display: flex;
+  align-items: flex-start;
+}
+
+.botao-ordenar {
+  display: flex;
+  align-items: center;
+  padding: 15px 16px;
+  background-color: transparent;
+  border: 1px solid #6c7e81;
+  border-radius: 16px;
+  color: #182f38;
+  font-size: 100%;
+}
+
+.botao-ordenar img {
+  margin-left: 8px;
+}
+
+.chip-filtro {
+  display: flex;
+  align-items: center;
+  margin-left: 8px;
+  padding: 15px 16px;
+  background-color: #163c66;
+  border: 1px solid #6c7e81;
+  border-radius: 16px;
+  color: #ffffff;
+  font-size: 100%;
+}
+
+.chip-filtro img {
+  margin-left: 8px;
+  padding: 4px;
+}
+
+.botao-ordenar:hover {
+  background-color: #eaf0ed;
+}
+
+.chip-filtro:hover {
+  background-color: #0f2c4d;
+}
+
+/* Menu de ordenação */
+.menu-ordenacao {
+  display: flex;
+  flex-direction: column;
+  width: 154px;
+  margin-top: 16px;
+  border: 1px solid #6c7e81;
+  border-radius: 16px;
+}
+
+.item-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  border: 0;
+  color: #182f38;
+  font-size: 100%;
+}
+
+.item-menu-primeiro {
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid #6c7e81;
+  border-radius: 16px 16px 0 0;
+}
+
+.item-menu-meio {
+  height: 41px;
+  padding: 0 16px;
+  border-top: 1px solid #6c7e81;
+  border-bottom: 1px solid #6c7e81;
+}
+
+.item-menu-ultimo {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 0 0 16px 16px;
+}
+
+.item-menu:hover {
+  background-color: #eaf0ed;
+}
+
+/* ---------- Linha do tempo ---------- */
+.linha-do-tempo {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+}
+
+.item-linha {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #6c7e81;
+}
+
+.imagem-item {
+  width: 222px;
+  height: 222px;
+  background-color: #d9d9d9;
+  border: 1px solid #ffffff;
+  border-radius: 16px;
+}
+
+.conteudo-item {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 224px;
+  margin-left: 16px;
+}
+
+.marcador {
+  display: flex;
+  align-items: flex-start;
+  width: 180px;
+  height: 13px;
+}
+
+.ponto {
+  width: 12px;
+  height: 12px;
+  margin-right: 10px;
+  background-color: #163c66;
+  border-radius: 999px;
+}
+
+.data {
+  color: #163c66;
+  font-size: 68.75%;
+}
+
+.registro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: 121px;
+  margin-top: 16px;
+}
+
+.etiqueta {
+  display: flex;
+  align-items: flex-start;
+  height: 26px;
+  padding: 5px 9px;
+  background-color: #eaf0ed;
+  border-radius: 999px;
+  color: #4f6269;
+  font-size: 62.5%;
+}
+
+.titulo-item {
+  margin-top: 8px;
+  color: #182f38;
+  font-size: 131.25%;
+}
+
+.descricao-item {
+  margin-top: 8px;
+  color: #5a5a57;
+  font-size: 81.25%;
+}
+
+/* ---------- Botão azul padrão ("Ver detalhes", "Acessar referência") ---------- */
+.botao-azul {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 24px;
+  margin-left: 16px;
+  background-color: #163c66;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 100%;
+}
+
+.botao-azul:hover {
+  background-color: #0f2c4d;
+}
+
+.seta {
+  margin-left: 8px;
+}
+
+/* ---------- "Ver tudo" ---------- */
+.acoes {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.botao-ver-tudo {
+  padding: 12px 24px;
+  background-color: #163c66;
+  border: 1px solid #d9dfd9;
+  border-radius: 16px;
+  color: #ffffff;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 100%;
+}
+
+.botao-ver-tudo:hover {
+  background-color: #0f2c4d;
+}
+
+/* ==========================================================
+   Página do projeto (projeto-macunaima.html)
+   Regras que faltavam neste arquivo: apresentação do projeto,
+   metadados, galeria e cards de referências.
+   ========================================================== */
+
+.titulo-h2-colado {
+  margin-top: 8px;
+}
+
+.apresentacao-projeto {
+  display: flex;
+  padding: 24px 64px;
+  background-color: #eaf0ed;
+}
+
+.seta-voltar {
+  width: 24px;
+  height: 36px;
+  margin-right: 16px;
+  color: #163c66;
+  font-size: 200%;
+}
+
+.apresentacao-texto {
+  flex: 1;
+}
+
+.titulo-projeto {
+  margin-top: 8px;
+}
+
+.texto-atividade {
+  margin-top: 8px;
+  color: #4f6269;
+  font-size: 93.75%;
+}
+
+.metadados {
+  display: flex;
+  margin-top: 16px;
+}
+
+.metadados .etiqueta {
+  margin-right: 8px;
+}
+
+/* Galeria */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.celula-foto {
+  width: 400px;
+  margin-left: 16px;
+  border-radius: 16px;
+}
+
+.celula-foto:first-child {
+  margin-left: 0;
+}
+
+.foto-documentada {
+  background-color: #ffffff;
+  border: 1px solid #d9dfd9;
+  border-radius: 16px;
+}
+
+.foto-placeholder {
+  height: 231px;
+  background-color: #d9d9d9;
+  border-radius: 15px;
+}
+
+/* Cards de referências */
+.cards-referencias {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.card-editorial {
+  width: 608px;
+  margin-left: 16px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #d9dfd9;
+  border-radius: 16px;
+}
+
+.card-editorial:first-child {
+  margin-left: 0;
+}
+
+.card-metadados {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.card-autor {
+  color: #4f6269;
+  font-size: 62.5%;
+}
+
+.card-titulo {
+  margin-top: 8px;
+  color: #182f38;
+  font-size: 118.75%;
+}
+
+.card-tema {
+  margin-top: 8px;
+  color: #4f6269;
+  font-size: 81.25%;
+}
+
+.card-acoes {
+  display: flex;
+  margin-top: 16px;
+}
+
+.botao-card {
+  margin-left: 0;
+}
