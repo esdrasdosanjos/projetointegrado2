@@ -195,13 +195,14 @@
 
 .etiqueta {
   display: flex;
-  align-items: flex-start;
-  height: 16px;
+  align-items: center;
+  height: auto;
   padding: 5px 9px;
   background-color: #eaf0ed;
   border-radius: 999px;
   color: #4f6269;
   font-size: 62.5%;
+  line-height: 1;
 }
 
 .titulo-item {
