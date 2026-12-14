@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Acervo | GELA</title>
+
+    <!-- CSS global do site -->
+    <link rel="stylesheet" href="global.css">
+
+    <link rel="stylesheet" href="acervo.css">
+
+</head>
+
+<body>
+
+    <!-- BARRA DE ACESSIBILIDADE -->
+<div class="a11y-bar">
+
+        <div class="a11y-bar__inner">
+
+            <a href="#conteudo" class="a11y-bar__skip">
+                Ir para o conteúdo ↓
+            </a>
+
+            <div class="a11y-bar__controls">
+
+                <button class="a11y-bar__btn"
+                id="botao-diminuir-fonte">
+                    A- Diminuir
+                </button>
+
+                <button class="a11y-bar__btn"
+                id="botao-aumentar-fonte">
+                    A+ Aumentar
+                </button>
+
+                <button type="button"
+    class="a11y-bar__btn"
+    id="botao-contraste"
+    aria-pressed="false"
+    >
+                    Alto contraste
+                </button>
+
+                <button type="button" class="a11y-bar__btn a11y-bar__btn--vlibras" id="botao-vlibras"
+                    aria-label="Ativar o tradutor de Libras (VLibras)">
+                    VLibras
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 2. CABEÇALHO -->
+
+    <header class="site-header">
+
+        <div class="site-header__inner">
+
+            <a href="index.html" class="site-header__brand">
+
+                <img
+                    src="gela-logo.svg"
+                    alt="Logo GELA"
+                    class="site-header__logo"
+                >
+
+            </a>
+
+            <button class="site-header__menu-btn">
+                Menu
+            </button>
+
+            <nav class="site-nav">
+
+                <ul class="site-nav__list">
+
+                    <li>
+                        <a href="#" class="site-nav__link">Início</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="site-nav__link">Sobre</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="site-nav__link">Portfólio</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="site-nav__link">Eventos</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="site-nav__link"  aria-current="page">Acervo</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="site-nav__link">Pesquisadores</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="site-nav__link">Apoios e Parcerias</a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="contato.html"
+                            class="site-nav__link"
+            
+                        >
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="conteudo">
+
+        <!-- APRESENTAÇÃO DO ACERVO -->
+        <section class="acervo-hero">
+            <div class="container">
+                <h1>Acervo</h1>
+
+                <p>
+                    Bibliografias, filmes, textos e podcasts para pesquisar arte e tecnologia.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- ÁREA DE PESQUISA E FILTROS -->
+        <section class="acervo-busca">
+
+            <div class="container">
+
+                <div class="acervo-busca__titulo">
+                    <span>ACERVO</span>
+                    <h1>Pesquise a referência que você procura</h1>
+                </div>
+
+
+                <!-- BOTÃO DE FILTROS E CATEGORIAS -->
+                <div class="acervo-categorias">
+
+                    <button type="button" class="botao-filtros">
+                        <span>⚲</span> Filtros
+                    </button>
+
+
+                </div>
+
+
+                <!-- FORMULÁRIO DE FILTROS -->
+                <form class="acervo-form" id="form-filtros">
+
+                    <div class="campo-filtro campo-palavra">
+                        <label for="palavra-chave">Palavra-chave</label>
+
+                        <input
+                            type="search"
+                            id="palavra-chave"
+                            placeholder="⌕ Buscar por título, tema, ano..."
+                        >
+                    </div>
+
+
+                    <div class="campo-filtro">
+                        <label for="area">Área</label>
+
+                        <select id="area">
+                            <option value="">Todas as áreas</option>
+                            <option value="Tecnologia">Tecnologia</option>
+                            <option value="Filme">Filme</option>
+                            <option value="Artigo">Artigo</option>
+                            <option value="Ensaio">Ensaio</option>
+                        </select>
+                    </div>
+
+
+                    <div class="campo-filtro">
+                        <label for="ano">Ano de publicação</label>
+
+                        <select id="ano">
+                            <option value="">Todos os anos</option>
+                            <option value="2024">2024</option>
+                            <option value="1985">1985</option>
+                            <option value="1969">1969</option>
+                            <option value="1935">1935</option>
+                        </select>
+                    </div>
+
+
+                    <div class="campo-filtro">
+                        <label for="autor">Autor</label>
+
+                        <select id="autor">
+                            <option value="">Todos os autores</option>
+                            <option value="Donna Haraway">Donna Haraway</option>
+                            <option value="Joaquim Pedro de Andrade">Joaquim Pedro de Andrade</option>
+                            <option value="João Vilela">João Vilela</option>
+                            <option value="Walter Benjamin">Walter Benjamin</option>
+                        </select>
+                    </div>
+
+                </form>
+
+
+                <!-- FILTROS SELECIONADOS -->
+                <div class="acervo-tags">
+
+                    <div class="acervo-tags__lista">
+                        <div class="acervo-tags__ativas" id="filtros-ativos"></div>
+
+                        <button type="button" class="botao-limpar" id="limpar-filtros" hidden>
+                            Limpar filtros
+                        </button>
+                    </div>
+
+                    <span class="acervo-quantidade" aria-live="polite">
+                        Exibindo <strong id="quantidade">4</strong> de <span id="total">4</span>
+                    </span>
+                </div>
+
+
+                <!-- RESULTADOS -->
+                <section class="acervo-resultados" id="resultados">
+
+                    <article class="referencia-card"
+                        data-titulo="A obra de arte na era de sua reprodutibilidade técnica"
+                        data-area="Artigo"
+                        data-ano="1935"
+                        data-autor="Walter Benjamin"
+                        data-tipo="Artigo"
+                        data-tags="reprodutibilidade, aura, fotografia, cinema, teoria da arte, filosofia da técnica">
+
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Artigo</span>
+                            <small>Walter Benjamin · 1935</small>
+                        </div>
+
+                        <h3>
+                            A obra de arte na era de sua reprodutibilidade técnica
+                        </h3>
+
+                        <p>Imagem • Técnica</p>
+
+                        <a href="reprodutibilidade.html">
+                            Acessar referência →
+                        </a>
+                    </article>
+
+
+                    <article class="referencia-card"
+                        data-titulo="Macunaíma"
+                        data-area="Filme"
+                        data-ano="1969"
+                        data-autor="Joaquim Pedro de Andrade"
+                        data-tipo="Filme"
+                        data-tags="identidade brasileira, cultura popular, antropofagia, modernidade, Cinema Novo">
+
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Filme</span>
+                            <small>Joaquim Pedro de Andrade · 1969</small>
+                        </div>
+
+                        <h3>Macunaíma</h3>
+
+                        <p>Cinema • Corpo</p>
+
+                        <a href="macunaima.html">
+                            Acessar referência →
+                        </a>
+                    </article>
+
+
+                    <article class="referencia-card"
+                        data-titulo="Manifesto ciborgue"
+                        data-area="Ensaio"
+                        data-ano="1985"
+                        data-autor="Donna Haraway"
+                        data-tipo="Ensaio"
+                        data-tags="ciborgue, corpo, tecnologia, identidade, feminismo, pós-humanismo, gênero">
+
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Ensaio</span>
+                            <small>Donna Haraway · 1985</small>
+                        </div>
+
+                        <h3>Manifesto ciborgue</h3>
+
+                        <p>Tecnologia • Gênero</p>
+
+                        <a href="manifesto.html">
+                            Acessar referência →
+                        </a>
+                    </article>
+
+
+                    <article class="referencia-card"
+                        data-titulo="Arte e território no interior"
+                        data-area="Ensaio"
+                        data-ano="2024"
+                        data-autor="João Vilela"
+                        data-tipo="Artigo"
+                        data-tags="arte, território, interior, contexto histórico">
+
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Artigo</span>
+                            <small>João Vilela · 2024</small>
+                        </div>
+
+                        <h3>Arte e território no interior</h3>
+
+                        <p>Contexto histórico</p>
+
+                        <a href="404.html">
+                            Acessar referência →
+                        </a>
+                    </article>
+
+                </section>
+
+
+                <!-- NENHUM RESULTADO (aparece sozinho quando os filtros não encontram nada) -->
+                <div class="estado-card estado-mensagem acervo-sem-resultado" id="estado-sem-resultado"
+                    role="status" hidden>
+                    <h3>Nenhum resultado</h3>
+                    <p>Revise a busca ou limpe os filtros.</p>
+                    <button type="button" class="botao-limpar" id="limpar-filtros-estado">
+                        Limpar filtros
+                    </button>
+                </div>
+
+                <!-- ACERVO VAZIO (aparece só se não houver nenhum card) -->
+                <div class="estado-card estado-mensagem acervo-sem-resultado" id="estado-vazio"
+                    role="status" hidden>
+                    <h3>Acervo ainda vazio</h3>
+                    <p>Explore nosso conteúdo em breve.</p>
+                </div>
+
+
+                <!-- ESTADOS DO ACERVO -->
+                <section class="acervo-estados">
+
+                    <div class="acervo-estados__titulo">
+                        <span>ESTADOS</span>
+                        <h2>Carregando, vazio e nenhum resultado</h2>
+                    </div>
+
+
+                    <div class="estados-grid">
+
+                        <!-- CARREGAMENTO -->
+                        <div class="estado-card estado-carregando">
+                            <strong>CARREGANDO</strong>
+
+                            <div class="skeleton skeleton-1"></div>
+                            <div class="skeleton skeleton-2"></div>
+                            <div class="skeleton skeleton-3"></div>
+                            <div class="skeleton skeleton-4"></div>
+                        </div>
+
+
+                        <!-- ACERVO VAZIO -->
+                        <div class="estado-card estado-mensagem">
+                            <div class="estado-icone"></div>
+                            <h3>Acervo ainda vazio</h3>
+                            <p>Explore nosso conteúdo em breve.</p>
+                        </div>
+
+
+                        <!-- NENHUM RESULTADO -->
+                        <div class="estado-card estado-mensagem">
+                            <div class="estado-icone"></div>
+                            <h3>Nenhum resultado</h3>
+                            <p>Revise a busca ou limpe os filtros.</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+ <footer class="site-footer">
+
+        <div class="site-footer__inner">
+
+            <div class="site-footer__top">
+
+                <!-- IDENTIFICAÇÃO -->
+
+                <div class="site-footer__institution">
+
+                    <h3 class="site-footer__title">
+                        GELA - Grupo de Estudos do LICCA
+                    </h3>
+
+                    <div class="site-footer__meta">
+                        <p>LICCA · ICA · UFC Quixadá</p>
+                        <p>Arte, ciência e tecnologia.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- NAVEGAÇÃO -->
+
+                <nav>
+
+                    <h4 class="site-footer__nav-heading">
+                        NAVEGAÇÃO
+                    </h4>
+
+                    <ul class="site-footer__nav-list">
+
+                        <li><a href="#" class="site-footer__nav-link">Sobre</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Portfólio</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Eventos</a></li>
+                        <li><a href="acervo.html" class="site-footer__nav-link">Acervo</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Pesquisadores</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Apoios e Parcerias</a></li>
+                        <li><a href="contato.html" class="site-footer__nav-link">Contato</a></li>
+
+                    </ul>
+
+                </nav>
+
+
+                <!-- LINKS DE APOIO -->
+
+                <div>
+
+                    <a href="#" class="site-footer__support-link">
+                        Como contribuir ↗
+                    </a>
+
+                    <a href="#" class="site-footer__support-link">
+                        Acessibilidade ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <hr class="site-footer__divider">
+
+
+            <!-- REDES SOCIAIS -->
+
+            <div class="site-footer__social">
+
+                <p class="site-footer__social-label">
+                    Redes Sociais
+                </p>
+
+                <div class="site-footer__social-list">
+
+                    <a href="#" >
+                        Instagram
+                    </a>
+
+                    <a href="#" >
+                        Facebook
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    
+    
+<script src="acessibilidade.js"></script>
+<script src="acervo.js"></script>
+
+
+
+</body>
+</html>

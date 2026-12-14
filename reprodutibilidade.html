@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A obra de arte na era de sua reprodutibilidade técnica | Acervo GELA</title>
+
+    <!-- CSS global do site -->
+    <link rel="stylesheet" href="global.css">
+
+    <!-- CSS exclusivo desta página -->
+    <link rel="stylesheet" href="referencia.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE ACESSIBILIDADE -->
+    <div class="a11y-bar">
+
+        <div class="a11y-bar__inner">
+
+            <a href="#conteudo" class="a11y-bar__skip">
+                Ir para o conteúdo ↓
+            </a>
+
+            <div class="a11y-bar__controls">
+
+                <button type="button" class="a11y-bar__btn" id="botao-diminuir-fonte"
+                    aria-label="Diminuir o tamanho da fonte">
+                    A- Diminuir
+                </button>
+
+                <button type="button" class="a11y-bar__btn" id="botao-aumentar-fonte"
+                    aria-label="Aumentar o tamanho da fonte">
+                    A+ Aumentar
+                </button>
+
+                <button type="button" class="a11y-bar__btn" id="botao-contraste" aria-pressed="false">
+                    Alto contraste
+                </button>
+
+                <button type="button" class="a11y-bar__btn a11y-bar__btn--vlibras" id="botao-vlibras"
+                    aria-label="Ativar o tradutor de Libras (VLibras)">
+                    VLibras
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <div class="site-header__inner">
+
+            <a href="index.html" class="site-header__brand">
+                <img src="gela-logo.svg" alt="Logo GELA" class="site-header__logo">
+            </a>
+
+            <button type="button" class="site-header__menu-btn" id="botao-menu"
+                aria-expanded="false" aria-controls="menu-principal">
+                Menu
+            </button>
+
+            <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+
+                <ul class="site-nav__list">
+                    <li><a href="index.html" class="site-nav__link">Início</a></li>
+                    <li><a href="#" class="site-nav__link">Sobre</a></li>
+                    <li><a href="#" class="site-nav__link">Portfólio</a></li>
+                    <li><a href="#" class="site-nav__link">Eventos</a></li>
+                    <li><a href="acervo.html" class="site-nav__link" aria-current="page">Acervo</a></li>
+                    <li><a href="#" class="site-nav__link">Pesquisadores</a></li>
+                    <li><a href="#" class="site-nav__link">Apoios e Parcerias</a></li>
+                    <li><a href="contato.html" class="site-nav__link">Contato</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="conteudo">
+
+        <!-- CABEÇALHO DA REFERÊNCIA -->
+        <section class="ref-hero">
+            <div class="container">
+
+                <span class="eyebrow eyebrow--interno">ACERVO</span>
+
+                <div class="ref-hero__titulo">
+                    <a href="acervo.html" class="ref-hero__voltar" aria-label="Voltar para o Acervo">
+                        <span aria-hidden="true">←</span>
+                    </a>
+
+                    <h1>A obra de arte na era de sua reprodutibilidade técnica</h1>
+                </div>
+
+                <p class="ref-hero__meta">Artigo · 16 páginas</p>
+
+                <p class="ref-hero__descricao">
+                    O que a reprodução técnica faz com a obra de arte, com a aura e com a política da imagem.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- CAPA + FICHA TÉCNICA -->
+        <section class="ref-ficha">
+            <div class="container">
+
+                <div class="ref-ficha__grid">
+                    
+                    <figure class="ref-ficha__capa">
+    <img
+        src="A obra de arte.jpg"
+        alt="Capa do livro"
+        class="ref-ficha__imagem">
+</figure>
+
+                    <div class="ref-ficha__dados">
+
+                        <span class="eyebrow eyebrow--interno">DADOS DA OBRA</span>
+
+                        <h2 class="section-title">Ficha técnica</h2>
+
+                        <p class="section-description">
+                            Edição brasileira em Magia e técnica, arte e política (Brasiliense, 1985),
+                            com tradução de Sergio Paulo Rouanet. Libertário para leitura, download e citação.
+                        </p>
+
+                        <dl class="ref-ficha__lista">
+                            <div>
+                                <dt>Autor:</dt>
+                                <dd>Walter Benjamin</dd>
+                            </div>
+                            <div>
+                                <dt>Ano de publicação:</dt>
+                                <dd>1935 (edição brasileira de 1985)</dd>
+                            </div>
+                            <div>
+                                <dt>Área:</dt>
+                                <dd>teoria da arte, filosofia da técnica</dd>
+                            </div>
+                            <div>
+                                <dt>Tags:</dt>
+                                <dd>reprodutibilidade, aura, fotografia, cinema</dd>
+                            </div>
+                        </dl>
+
+                        <div class="ref-ficha__acoes">
+                            <a href="https://mom.arq.ufmg.br/mom/02_babel/textos/benjamin-obra-de-arte-1.pdf" class="btn btn--primary"
+                                target="_blank" rel="noopener noreferrer">
+                                Ler artigo completo <span aria-hidden="true">↗</span>
+                                <span class="sr-only">(abre em nova aba)</span>
+                            </a>
+
+                            <a href="#como-citar" class="btn btn--secondary">
+                                Referência ABNT <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TEXTOS: RESUMO, NOTA CURATORIAL E COMO CITAR -->
+        <section class="ref-texto">
+            <div class="container">
+
+                <div class="ref-texto__coluna">
+
+                    <h2>Resumo</h2>
+                    <p>
+                        Benjamin parte de uma constatação simples: a fotografia, o cinema e a imprensa
+                        permitem reproduzir uma obra de arte em quantidade quase ilimitada. Com isso, a obra
+                        perde o seu "aqui e agora", a sua aura e a sua autoridade. O ensaio acompanha o que
+                        acontece quando essa autoridade se desfaz e tenta mostrar como uma sociedade que só
+                        reproduz imagens passa a olhar a política, a arte e a história de outra maneira.
+                    </p>
+
+                    <h2>Nota Curatorial do Gela</h2>
+                    <p>
+                        Voltamos a este ensaio a cada nova rodada de debates sobre imagem, tecnologia e
+                        circulação. Hoje, com a inteligência artificial e as redes sociais, a pergunta de
+                        Benjamin ganha novos contornos: o que muda quando a imagem pode ser copiada,
+                        remixada e distribuída em segundos? Esta referência é a porta de entrada do grupo
+                        para pensar a imagem técnica no contexto contemporâneo.
+                    </p>
+
+                    <h2 id="como-citar">Como citar (ABNT)</h2>
+                    <p>
+                        BENJAMIN, Walter. A obra de arte na era de sua reprodutibilidade técnica.
+                        In: <strong>Magia e técnica, arte e política</strong>: ensaios sobre literatura e
+                        história da cultura. Tradução de Sergio Paulo Rouanet. São Paulo: Brasiliense,
+                        1985. p. 165-196. (Obras escolhidas, v. 1).
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- LEITURA EMBUTIDA -->
+        <section class="ref-leitura" aria-labelledby="titulo-leitura">
+            <div class="container">
+
+                <span class="eyebrow eyebrow--interno">LEITURA EMBUTIDA</span>
+
+                <h2 id="titulo-leitura" class="section-title">Leia o artigo aqui, sem baixar nada</h2>
+
+                <p class="section-description">
+                    O leitor carrega o PDF do ensaio na própria página, com download e tela cheia no
+                    topo do leitor. Funciona também no celular, sem sair do acervo.
+                </p>
+
+                <div class="ref-leitura__quadro">
+                    <iframe src="assets/pdf/obra-de-arte.pdf"
+                        title="Leitor de PDF: A obra de arte na era de sua reprodutibilidade técnica"
+                        loading="lazy"></iframe>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- REFERÊNCIAS RELACIONADAS -->
+        <section class="ref-relacionadas" aria-labelledby="titulo-relacionadas">
+            <div class="container">
+
+                <span class="eyebrow eyebrow--interno">CONTINUE LENDO</span>
+
+                <h2 id="titulo-relacionadas" class="section-title">Referências relacionadas</h2>
+
+                <p class="section-description">
+                    Obras que o grupo lê junto com este ensaio: o mesmo debate sobre imagem e técnica,
+                    em outras superfícies.
+                </p>
+
+                <div class="ref-relacionadas__grid">
+
+                    <article class="referencia-card">
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Filme</span>
+                            <small>João Vilela · 1969</small>
+                        </div>
+
+                        <h3>Macunaíma</h3>
+                        <p>Cinema • Corpo</p>
+
+                        <a href="macunaima.html">Acessar referência →</a>
+                    </article>
+
+                    <article class="referencia-card">
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Ensaio</span>
+                            <small>Donna Haraway · 1985</small>
+                        </div>
+
+                        <h3>Manifesto ciborgue</h3>
+                        <p>Tecnologia • Gênero</p>
+
+                        <a href="manifesto.html">Acessar referência →</a>
+                    </article>
+
+                    <article class="referencia-card">
+                        <div class="referencia-card__topo">
+                            <span class="referencia-tag">Artigo</span>
+                            <small>João Vilela · 2024</small>
+                        </div>
+
+                        <h3>Arte e território no interior</h3>
+                        <p>Contexto histórico</p>
+
+                        <a href="404.html">Acessar referência →</a>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <div class="site-footer__inner">
+
+            <div class="site-footer__top">
+
+                <div class="site-footer__institution">
+                    <h3 class="site-footer__title">GELA - Grupo de Estudos do LICCA</h3>
+
+                    <div class="site-footer__meta">
+                        <p>LICCA · ICA · UFC Quixadá</p>
+                        <p>Arte, ciência e tecnologia.</p>
+                    </div>
+                </div>
+
+                <nav aria-label="Navegação do rodapé">
+                    <h4 class="site-footer__nav-heading">NAVEGAÇÃO</h4>
+
+                    <ul class="site-footer__nav-list">
+                        <li><a href="#" class="site-footer__nav-link">Sobre</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Portfólio</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Eventos</a></li>
+                        <li><a href="acervo.html" class="site-footer__nav-link">Acervo</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Pesquisadores</a></li>
+                        <li><a href="#" class="site-footer__nav-link">Apoios e Parcerias</a></li>
+                        <li><a href="contato.html" class="site-footer__nav-link">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <a href="#" class="site-footer__support-link">Como contribuir ↗</a>
+                    <a href="#" class="site-footer__support-link">Acessibilidade ↗</a>
+                </div>
+
+            </div>
+
+            <hr class="site-footer__divider">
+
+            <div class="site-footer__social">
+                <p class="site-footer__social-label">Redes Sociais</p>
+
+                <div class="site-footer__social-list">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- WIDGET DO VLIBRAS (deve ficar dentro do body, antes dos scripts) -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script src="acessibilidade.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,381 @@
+/* ==========================================================================
+   GELA — Página de detalhe da referência (referencia.html)
+   Usa os tokens do global.css. Estilos exclusivos desta página.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Cabeçalho da referência
+   -------------------------------------------------------------------------- */
+.ref-hero {
+  background-color: var(--surface-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-block: var(--space-32);
+}
+
+.ref-hero .container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.ref-hero__titulo {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-16);
+}
+
+.ref-hero__titulo h1 {
+  font-size: var(--fs-hero-interno);
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ref-hero__voltar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--size-target-min);
+  height: var(--size-target-min);
+  border-radius: var(--radius-control);
+  color: var(--action-primary);
+  font-size: var(--fs-h3);
+  text-decoration: none;
+  transition: background-color var(--transition-fast);
+}
+
+.ref-hero__voltar:hover {
+  background-color: var(--surface-card);
+}
+
+.ref-hero__meta {
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--text-secondary);
+  padding-left: calc(var(--size-target-min) + var(--space-16));
+}
+
+.ref-hero__descricao {
+  font-size: var(--fs-lead-interno);
+  line-height: var(--lh-lead);
+  color: var(--text-secondary);
+  padding-left: calc(var(--size-target-min) + var(--space-16));
+  max-width: 760px;
+}
+
+/* --------------------------------------------------------------------------
+   Capa + ficha técnica
+   -------------------------------------------------------------------------- */
+.ref-ficha {
+  padding-block: var(--space-64);
+}
+
+.ref-ficha__grid {
+  display: grid;
+  grid-template-columns: minmax(240px, 360px) 1fr;
+  gap: var(--space-64);
+  align-items: center;
+}
+
+.ref-ficha__capa {
+  width: 100%;
+}
+
+.ref-ficha__placeholder {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background-color: var(--placeholder-bg);
+  border-radius: var(--radius-card);
+}
+
+.ref-ficha__dados {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  max-width: 560px;
+}
+
+.ref-ficha__lista {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+}
+
+.ref-ficha__lista > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-8);
+}
+
+.ref-ficha__lista dt {
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.ref-ficha__lista dd {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.ref-ficha__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  margin-top: var(--space-8);
+}
+
+/* --------------------------------------------------------------------------
+   Resumo, nota curatorial e como citar
+   -------------------------------------------------------------------------- */
+.ref-texto {
+  padding-block: var(--space-48);
+}
+
+.ref-texto__coluna {
+  max-width: 760px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.ref-texto__coluna h2 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  font-weight: 700;
+  margin-top: var(--space-16);
+  scroll-margin-top: var(--space-24);
+}
+
+.ref-texto__coluna h2:first-child {
+  margin-top: 0;
+}
+
+.ref-texto__coluna p {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Leitura embutida (PDF)
+   -------------------------------------------------------------------------- */
+.ref-leitura {
+  padding-block: var(--space-64);
+}
+
+.ref-leitura .container,
+.ref-relacionadas .container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.ref-leitura__quadro {
+  margin-top: var(--space-24);
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 420px;
+  background-color: var(--placeholder-bg);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.ref-leitura__quadro iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Referências relacionadas
+   -------------------------------------------------------------------------- */
+.ref-relacionadas {
+  padding-block: var(--space-64);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ref-relacionadas__grid {
+  margin-top: var(--space-24);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-24);
+}
+
+/* Cards (mesmas classes do acervo.css, para manter o visual idêntico) */
+.referencia-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+  padding: var(--space-24);
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-elevated);
+}
+
+.referencia-card__topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.referencia-card__topo small {
+  font-size: var(--fs-eyebrow);
+  line-height: var(--lh-eyebrow);
+  color: var(--text-secondary);
+}
+
+.referencia-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 2px var(--space-12);
+  border-radius: var(--radius-pill);
+  background-color: var(--surface-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-eyebrow);
+  line-height: var(--lh-eyebrow);
+}
+
+.referencia-card h3 {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-weight: 700;
+}
+
+.referencia-card p {
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--text-secondary);
+}
+
+.referencia-card > a {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-target-min);
+  padding: 0 var(--space-16);
+  margin-top: var(--space-8);
+  background-color: var(--action-primary);
+  color: var(--text-inverse);
+  border-radius: var(--radius-control);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--transition-fast);
+}
+
+.referencia-card > a:hover {
+  background-color: var(--action-hover);
+}
+
+/* --------------------------------------------------------------------------
+   Responsividade
+   -------------------------------------------------------------------------- */
+@media (max-width: 1120px) {
+  .ref-ficha__grid {
+    gap: var(--space-32);
+  }
+
+  .ref-hero__titulo h1 {
+    font-size: var(--fs-h1);
+  }
+}
+
+@media (max-width: 768px) {
+  .ref-ficha {
+    padding-block: var(--space-32);
+  }
+
+  .ref-ficha__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ref-ficha__capa {
+    max-width: 320px;
+  }
+
+  .ref-leitura,
+  .ref-relacionadas {
+    padding-block: var(--space-48);
+  }
+
+  .ref-leitura__quadro {
+    aspect-ratio: 3 / 4;
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ref-hero__titulo h1 {
+    font-size: var(--fs-h2);
+    line-height: var(--lh-h2);
+  }
+
+  .ref-hero__meta,
+  .ref-hero__descricao {
+    padding-left: 0;
+  }
+
+  .ref-ficha__acoes .btn {
+    width: 100%;
+    white-space: normal;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Alto contraste (o contraste.js aplica a classe no <body>)
+   -------------------------------------------------------------------------- */
+body.alto-contraste .ref-hero,
+body.alto-contraste .ref-relacionadas {
+  border-color: #ffffff !important;
+}
+
+body.alto-contraste .eyebrow,
+body.alto-contraste .ref-ficha__lista dt,
+body.alto-contraste .ref-ficha__lista dd,
+body.alto-contraste .ref-texto__coluna strong {
+  color: #ffffff !important;
+}
+
+body.alto-contraste .ref-hero__voltar {
+  border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste .ref-ficha__placeholder,
+body.alto-contraste .ref-leitura__quadro {
+  background-color: #242424 !important;
+  border: 2px solid #ffffff !important;
+}
+
+/* Botões da ficha técnica (são links com a classe .btn) */
+body.alto-contraste .btn {
+  background-color: #000000 !important;
+  color: #ffff00 !important;
+  border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste .btn:hover {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+}
+
+/* Cards relacionados: mesma exceção usada no acervo (fundo branco, texto preto) */
+body.alto-contraste .referencia-card {
+  box-shadow: none !important;
+}
+
+/* Foco visível em alto contraste */
+body.alto-contraste :focus-visible {
+  outline: 3px solid #ffff00 !important;
+  outline-offset: 2px;
+}
