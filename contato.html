@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato | GELA</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="global.css">
+
+    <!-- CSS ESPECÍFICO DA PÁGINA -->
+    <link rel="stylesheet" href="contato.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE ACESSIBILIDADE -->
+    <div class="a11y-bar">
+        <div class="a11y-bar__inner">
+
+            <a href="#conteudo" class="a11y-bar__skip">
+                Ir para o conteúdo ↓
+            </a>
+
+            <div class="a11y-bar__controls">
+                <button type="button" class="a11y-bar__btn"
+                id="botao-diminuir-fonte">
+                    A- Diminuir
+                </button>
+
+                <button type="button" class="a11y-bar__btn"
+                id="botao-aumentar-fonte">
+                    A+ Aumentar
+                </button>
+
+                <button  type="button"
+    class="a11y-bar__btn"
+    id="botao-contraste"
+    aria-pressed="false"
+    aria-label="Ativar ou desativar alto contraste">
+                    Alto contraste
+                </button>
+
+                <button type="button" class="a11y-bar__btn a11y-bar__btn--vlibras" id="botao-vlibras"
+                    aria-label="Ativar o tradutor de Libras (VLibras)" >
+                    VLibras
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- CABEÇALHO -->
+    <header class="site-header">
+
+        <div class="site-header__inner">
+
+            <!-- LOGO -->
+            <a href="index.html" class="site-header__brand">
+                <img
+                    src="gela-logo.svg"
+                    alt="Logo GELA"
+                    class="site-header__logo">
+            </a>
+
+            <!-- BOTÃO DO MENU -->
+            <button
+                class="site-header__menu-btn"
+                type="button"
+                aria-label="Abrir menu">
+                Menu
+            </button>
+
+            <!-- NAVEGAÇÃO -->
+            <nav class="site-nav" aria-label="Navegação principal">
+
+                <ul class="site-nav__list">
+
+                    <li>
+                        <a href="index.html" class="site-nav__link">
+                            Início
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="sobre.html" class="site-nav__link">
+                            Sobre
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="portfolio.html" class="site-nav__link">
+                            Portfólio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="eventos.html" class="site-nav__link">
+                            Eventos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="acervo.html" class="site-nav__link">
+                            Acervo
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="pesquisadores.html" class="site-nav__link">
+                            Pesquisadores
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="apoios.html" class="site-nav__link">
+                            Apoios e Parcerias
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="contato.html"
+                            class="site-nav__link"
+                            aria-current="page">
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="conteudo">
+
+        <!-- APRESENTAÇÃO DA PÁGINA -->
+        <section class="contato-hero">
+
+            <div class="container">
+
+                <h1>Contato</h1>
+
+                <p>
+                    Converse com o GELA sobre pesquisa,
+                    programação e novas parcerias.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMAÇÕES DE CONTATO E MAPA -->
+        <section class="contato-conteudo">
+
+            <div class="container">
+
+                <div class="contato-grid">
+
+                    <!-- COLUNA DE INFORMAÇÕES -->
+                    <div class="contato-informacoes">
+
+                        <h2>Fale com o GELA</h2>
+
+                        <p class="contato-descricao">
+                            Tire dúvidas ou faça parte do projeto!
+                        </p>
+
+
+                        <!-- E-MAIL -->
+                        <div class="contato-item">
+
+                            <span class="contato-item__icone"
+                                aria-hidden="true">
+                                ✉
+                            </span>
+
+                            <h3>Email</h3>
+
+                            <a href="mailto:email@example.com">
+                                gelicca@gmail.com
+                            </a>
+
+                        </div>
+
+
+                        <!-- TELEFONE -->
+                        <div class="contato-item">
+
+                            <span class="contato-item__icone"
+                                aria-hidden="true">
+                                
+                            </span>
+
+                            <h3>Telefone</h3>
+
+                            <a >
+                                +55(88)99999999
+                            </a>
+
+                        </div>
+
+
+                        <!-- ENDEREÇO -->
+                        <div class="contato-item">
+
+                            <span class="contato-item__icone"
+                                aria-hidden="true">
+                                
+                            </span>
+
+                            <h3>Endereço</h3>
+
+                            <p>
+                                Av. José de Freitas Queiroz, 5003 -
+                                Quixadá, CE, 63902-580
+                            </p>
+
+                            <a
+                                href="https://www.google.com/maps/search/?api=1&query=UFC+Campus+Quixad%C3%A1"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Ver rotas →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MAPA -->
+                    <div class="contato-mapa">
+
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4197.306921235062!2d-39.05915108919862!3d-4.979226750793597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7be9e1bee212d41%3A0x705b4707028de537!2sUFC%20-%20Federal%20University%20of%20Cear%C3%A1%20-%20Quixad%C3%A1%20Campus!5e1!3m2!1sen!2sbr!4v1796745773746!5m2!1sen!2sbr"
+                            title="Localização da UFC - Campus Quixadá"
+                            loading="lazy"
+                            allowfullscreen
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <div class="site-footer__inner">
+
+            <div class="site-footer__top">
+
+
+                <!-- IDENTIFICAÇÃO DO GELA -->
+                <div class="site-footer__institution">
+
+                    <h3 class="site-footer__title">
+                        GELA - Grupo de Estudos do LICCA
+                    </h3>
+
+                    <div class="site-footer__meta">
+                        <p>LICCA · ICA · UFC Quixadá</p>
+                        <p>Arte, ciência e tecnologia.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- NAVEGAÇÃO -->
+                <nav aria-label="Navegação do rodapé">
+
+                    <h4 class="site-footer__nav-heading">
+                        NAVEGAÇÃO
+                    </h4>
+
+                    <ul class="site-footer__nav-list">
+
+                        <li>
+                            <a href="sobre.html"
+                                class="site-footer__nav-link">
+                                Sobre
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="portfolio.html"
+                                class="site-footer__nav-link">
+                                Portfólio
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="eventos.html"
+                                class="site-footer__nav-link">
+                                Eventos
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="acervo.html"
+                                class="site-footer__nav-link">
+                                Acervo
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="pesquisadores.html"
+                                class="site-footer__nav-link">
+                                Pesquisadores
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="apoios.html"
+                                class="site-footer__nav-link">
+                                Apoios e Parcerias
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contato.html"
+                                class="site-footer__nav-link">
+                                Contato
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+
+                <!-- LINK PARA CONTRIBUIÇÃO -->
+                <div class="site-footer__support">
+                    <a href="contribuir.html"
+                        class="site-footer__support-link">
+                        Como contribuir ↗
+                    </a>
+                </div>
+
+
+                <!-- LINK PARA ACESSIBILIDADE -->
+                <div class="site-footer__accessibility">
+                    <a href="acessibilidade.html"
+                        class="site-footer__support-link">
+                        Acessibilidade ↗
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- DIVISÓRIA -->
+            <hr class="site-footer__divider">
+
+
+            <!-- REDES SOCIAIS -->
+            <div class="site-footer__social">
+
+                <p class="site-footer__social-label">
+                    Redes Sociais
+                </p>
+
+                <div class="site-footer__social-list">
+
+                     <a href="#" >
+                        Instagram
+                    </a>
+
+                    <a href="#" >
+                        Facebook
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+<script src="acessibilidade.js"></script>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
+</body>
+</html>
