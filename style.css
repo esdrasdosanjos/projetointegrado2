@@ -1,260 +1,415 @@
 
-/* ---------- Apresentação (página Portfólio) ---------- */
-.apresentacao {
-  padding: 52px 64px;
-  background-color: #eaf0ed;
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2e8;
+    color: #263b3c;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    background-color: #eaf2ee;
+    color: #173e63;
+    border-top: 22px solid #173e63;
+}
+
+/* Navegação */
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+    gap: 20px;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #173e63;
+    flex-shrink: 0;
+}
+
+/* Menu */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu a {
+    color: #52636a;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.menu a:hover {
+    color: #173e63;
+}
+
+.menu a.ativo {
+    color: #173e63;
+    font-weight: bold;
+    border-bottom: 2px solid #173e63;
+    padding-bottom: 5px;
+}
+
+/* Título */
 
 .titulo-pagina {
-  font-size: 287.5%;
-  color: #182f38;
+    padding: 25px 4% 28px;
+    background-color: #eaf2ee;
 }
 
-.resumo {
-  max-width: 760px;
-  margin-top: 8px;
-  color: #5a5a57;
-  font-size: 118.75%;
+.titulo-pagina h1 {
+    font-size: 30px;
+    color: #173e63;
+    margin-bottom: 8px;
 }
 
-/* ---------- Seções ---------- */
-.secao-pagina {
-  display: flex;
-  flex-direction: column;
-  padding: 64px;
-  background-color: #faf7ef;
+.titulo-pagina p {
+    font-size: 12px;
+    color: #687474;
+    line-height: 1.6;
+    max-width: 650px;
 }
 
-.titulo-secao {
-  max-width: 820px;
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+main {
+    background-color: #f5f2e8;
 }
 
-.sobretitulo {
-  color: #4f6269;
-  font-size: 68.75%;
+.pesquisadores {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 35px 4% 45px;
 }
 
-.titulo-h2 {
-  margin-top: 16px;
-  color: #182f38;
-  font-size: 200%;
+.categoria {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #687474;
 }
 
-/* ---------- Filtros ---------- */
-.filtros {
-  margin-top: 28px;
+.pesquisadores h2 {
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+    color: #263b3c;
 }
 
-.filtros-linha {
-  display: flex;
-  align-items: flex-start;
+/* =====================================
+   CARTÕES DOS PESQUISADORES
+===================================== */
+
+.lista-pesquisadores {
+    width: 100%;
+    display: grid;
+
+    /* Duas colunas, como no Figma */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
 }
 
-.botao-ordenar {
-  display: flex;
-  align-items: center;
-  padding: 15px 16px;
-  background-color: transparent;
-  border: 1px solid #6c7e81;
-  border-radius: 16px;
-  color: #182f38;
-  font-size: 100%;
+.card-pesquisador {
+    width: 100%;
+    min-width: 0;
+    min-height: 150px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 16px;
+    padding: 15px;
+
+    background-color: #ffffff;
+    border: 1px solid #e8e7df;
+    border-radius: 5px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
 }
 
-.botao-ordenar img {
-  margin-left: 8px;
+/* =====================================
+   FOTOGRAFIAS
+===================================== */
+
+.foto-pesquisador {
+    width: 115px;
+    height: 115px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.chip-filtro {
-  display: flex;
-  align-items: center;
-  margin-left: 8px;
-  padding: 15px 16px;
-  background-color: #163c66;
-  border: 1px solid #6c7e81;
-  border-radius: 16px;
-  color: #ffffff;
-  font-size: 100%;
+/* Remove os círculos decorativos */
+
+.foto-pesquisador::before {
+    display: none;
+    content: none;
 }
 
-.chip-filtro img {
-  margin-left: 8px;
-  padding: 4px;
+.foto-pesquisador img {
+    display: block;
+
+    width: 110px;
+    height: 110px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
 }
 
-.botao-ordenar:hover {
-  background-color: #eaf0ed;
+/* =====================================
+   INFORMAÇÕES
+===================================== */
+
+.informacoes {
+    flex: 1;
+    min-width: 0;
 }
 
-.chip-filtro:hover {
-  background-color: #0f2c4d;
+.informacoes h3 {
+    font-size: 17px;
+    color: #263b3c;
+    margin-bottom: 8px;
 }
 
-/* Menu de ordenação */
-.menu-ordenacao {
-  display: flex;
-  flex-direction: column;
-  width: 154px;
-  margin-top: 16px;
-  border: 1px solid #6c7e81;
-  border-radius: 16px;
+.informacoes p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #737b77;
+    margin-bottom: 12px;
 }
 
-.item-menu {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: transparent;
-  border: 0;
-  color: #182f38;
-  font-size: 100%;
+/* =====================================
+   BOTÃO DO CURRÍCULO
+===================================== */
+
+.botao-lattes {
+    display: inline-block;
+
+    background-color: #173e63;
+    color: #ffffff;
+
+    padding: 9px 12px;
+
+    border-radius: 4px;
+
+    font-size: 10px;
+    font-weight: bold;
+
+    transition: background-color 0.3s ease;
 }
 
-.item-menu-primeiro {
-  height: 44px;
-  padding: 0 16px;
-  border: 1px solid #6c7e81;
-  border-radius: 16px 16px 0 0;
+.botao-lattes:hover {
+    background-color: #28577f;
 }
 
-.item-menu-meio {
-  height: 41px;
-  padding: 0 16px;
-  border-top: 1px solid #6c7e81;
-  border-bottom: 1px solid #6c7e81;
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    background-color: #173e63;
+    color: #ffffff;
+
+    padding: 30px 4% 18px;
+    margin-top: 0;
 }
 
-.item-menu-ultimo {
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 0 0 16px 16px;
+.rodape-conteudo {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 35px;
+
+    padding-bottom: 22px;
 }
 
-.item-menu:hover {
-  background-color: #eaf0ed;
+.rodape h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
 }
 
-/* ---------- Linha do tempo ---------- */
-.linha-do-tempo {
-  display: flex;
-  flex-direction: column;
-  margin-top: 28px;
+.rodape h3 {
+    font-size: 11px;
+    margin-bottom: 10px;
 }
 
-.item-linha {
-  display: flex;
-  align-items: center;
-  padding: 20px 0;
-  border-bottom: 1px solid #6c7e81;
+.rodape p,
+.rodape a {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #e0e7eb;
 }
 
-.imagem-item {
-  width: 222px;
-  height: 222px;
-  background-color: #d9d9d9;
-  border: 1px solid #ffffff;
-  border-radius: 16px;
+.rodape-links,
+.rodape-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
-.conteudo-item {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  height: 224px;
-  margin-left: 16px;
+.rodape-inferior {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.marcador {
-  display: flex;
-  align-items: flex-start;
-  width: 180px;
-  height: 13px;
+/* Redes sociais */
+
+.redes-sociais {
+    display: flex;
+    gap: 8px;
 }
 
-.ponto {
-  width: 12px;
-  height: 12px;
-  margin-right: 10px;
-  background-color: #163c66;
-  border-radius: 999px;
+.redes-sociais a {
+    width: 25px;
+    height: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    font-size: 8px;
 }
 
-.data {
-  color: #163c66;
-  font-size: 68.75%;
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+/* Celulares */
+
+@media (max-width: 600px) {
+
+    .topo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 26px;
+    }
+
+    .pesquisadores {
+        padding: 30px 5%;
+    }
+
+    .pesquisadores h2 {
+        font-size: 19px;
+    }
+
+    /* Uma coluna somente em celulares */
+
+    .lista-pesquisadores {
+        grid-template-columns: 1fr;
+    }
+
+    .card-pesquisador {
+        flex-direction: row;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .foto-pesquisador {
+        width: 90px;
+        height: 90px;
+    }
+
+    .foto-pesquisador img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .rodape-conteudo {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .rodape-identidade {
+        grid-column: 1 / -1;
+    }
+
 }
 
-.registro {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  height: 121px;
-  margin-top: 16px;
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+/* Rodapé da página */
+.rodape {
+    background-color: #173e63;
+    color: white;
+    text-align: center;
+    padding: 35px 7%;
+    margin-top: 50px;
 }
 
-.etiqueta {
-  display: flex;
-  align-items: center;
-  height: auto;
-  padding: 5px 9px;
-  background-color: #eaf0ed;
-  border-radius: 999px;
-  color: #4f6269;
-  font-size: 62.5%;
-  line-height: 1;
+.rodape h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
 }
 
-.titulo-item {
-  margin-top: 8px;
-  color: #182f38;
-  font-size: 131.25%;
+.rodape p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #e0e7eb;
 }
 
-.descricao-item {
-  margin-top: 8px;
-  color: #5a5a57;
-  font-size: 81.25%;
-}
-
-/* ---------- Botão azul padrão ("Ver detalhes", "Acessar referência") ---------- */
-.botao-azul {
-  display: flex;
-  align-items: center;
-  height: 48px;
-  padding: 0 24px;
-  margin-left: 16px;
-  background-color: #163c66;
-  border-radius: 8px;
-  color: #ffffff;
-  font-size: 100%;
-}
-
-.botao-azul:hover {
-  background-color: #0f2c4d;
-}
-
-.seta {
-  margin-left: 8px;
-}
-
-/* ---------- "Ver tudo" ---------- */
-.acoes {
-  display: flex;
-  justify-content: center;
-  margin-top: 24px;
-}
-
-.botao-ver-tudo {
-  padding: 12px 24px;
-  background-color: #163c66;
-  border: 1px solid #d9dfd9;
-  border-radius: 16px;
-  color: #ffffff;
-  font-family: Roboto, Arial, sans-serif;
-  font-size: 100%;
-}
-
-.botao-ver-tudo:hover {
-  background-color: #0f2c4d;
+.rodape .direitos {
+    margin-top: 15px;
+    font-size: 11px;
 }
