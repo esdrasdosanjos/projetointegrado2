@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio — GELA | Grupo de Estudos do LICCA</title>
+  <meta name="description" content="Linha do tempo cronológica de leituras, exibições, oficinas e encontros realizados pelo GELA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/paginas-internas.css">
+</head>
+<body data-pagina="portfolio">
+  <div id="gela-topo"></div>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Apresentação -->
+    <section class="hero-interno" aria-labelledby="titulo-portfolio">
+      <div class="container hero-interno__content">
+        <h1 id="titulo-portfolio" class="hero-interno__title">Portfólio</h1>
+        <p class="hero-interno__lead">
+          Registro cronológico das leituras, exibições, oficinas e encontros do GELA.
+        </p>
+      </div>
+    </section>
+
+    <!-- Linha do tempo de realizações -->
+    <section class="interna-secao" aria-labelledby="titulo-linha-tempo">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">PORTFÓLIO</p>
+          <h2 id="titulo-linha-tempo" class="section-title">Linha do tempo</h2>
+        </div>
+
+        <div class="toolbar-filtros">
+          <div class="toolbar-filtros__grupo">
+            <label for="portfolio-ordem" class="sr-only">Ordenar ou filtrar realizações</label>
+            <select id="portfolio-ordem" class="gela-select">
+              <option value="antigos">Ordenar por: Mais antigos</option>
+              <option value="recentes">Ordenar por: Mais recentes</option>
+              <option value="destaque">Filtrar: Em destaque</option>
+              <option value="atualizado">Ordenar por: Atualizado</option>
+            </select>
+
+            <button
+              id="portfolio-chip-ativo"
+              type="button"
+              class="filtro-chip-ativo"
+              aria-label="Remover filtro ou ordenação atual"
+            >
+              <span id="portfolio-chip-texto">Mais antigos</span>
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <p id="portfolio-status" class="section-description" role="status" aria-live="polite">
+            Exibindo 3 realizações.
+          </p>
+        </div>
+
+        <div id="lista-portfolio" class="timeline-list"></div>
+
+        <div style="display: flex; justify-content: center; width: 100%; padding-top: var(--space-8);">
+          <button id="portfolio-ver-tudo" type="button" class="btn btn--primary btn--pill">
+            Ver tudo
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="gela-rodape"></div>
+
+  <script type="module" src="js/portfolio.js"></script>
+</body>
+</html>

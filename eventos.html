@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos — GELA | Grupo de Estudos do LICCA</title>
+  <meta name="description" content="Agenda de encontros, oficinas, exibições de cinema e webinars promovidos pelo GELA em Quixadá e online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/paginas-internas.css">
+</head>
+<body data-pagina="eventos">
+  <div id="gela-topo"></div>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Apresentação -->
+    <section class="hero-interno" aria-labelledby="titulo-eventos">
+      <div class="container hero-interno__content">
+        <h1 id="titulo-eventos" class="hero-interno__title">Eventos</h1>
+        <p class="hero-interno__lead">
+          Agenda de encontros, oficinas, exibições e webinars.
+        </p>
+      </div>
+    </section>
+
+    <!-- Próximos eventos -->
+    <section class="interna-secao" aria-labelledby="titulo-proximos-eventos">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">AGENDA</p>
+          <h2 id="titulo-proximos-eventos" class="section-title">Próximos eventos</h2>
+        </div>
+
+        <div id="lista-proximos-eventos" class="eventos-grid"></div>
+
+        <div id="eventos-empty" class="empty-state-card" hidden>
+          <img class="empty-state-card__icon" src="assets/icons/icon-empty-state.svg" width="36" height="36" alt="" aria-hidden="true">
+          <h3 class="empty-state-card__title">Não há eventos próximos</h3>
+          <p class="empty-state-card__desc">
+            Consulte os eventos anteriores ou explore o Observatório de Referências no acervo do grupo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eventos anteriores -->
+    <section id="eventos-anteriores" class="interna-secao" aria-labelledby="titulo-eventos-anteriores">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">PORTFÓLIO</p>
+          <h2 id="titulo-eventos-anteriores" class="section-title">Eventos anteriores</h2>
+        </div>
+
+        <div id="lista-eventos-anteriores" class="timeline-list"></div>
+
+        <div style="display: flex; justify-content: center; width: 100%; padding-top: var(--space-8);">
+          <a class="btn btn--primary btn--pill" href="portfolio.html">Ver tudo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Encontro online (Webinars) -->
+    <section class="interna-secao" aria-labelledby="titulo-encontro-online">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">VÍDEO</p>
+          <h2 id="titulo-encontro-online" class="section-title">Encontro online</h2>
+          <p class="section-description">
+            Assista a uma prévia de como é nossos encontros online
+          </p>
+        </div>
+
+        <div class="video-showcase">
+          <iframe
+            class="video-showcase__iframe"
+            src="https://drive.google.com/file/d/1_BzfdF-5RkKuBWdt3mRyrBD8wYNW4IYR/preview"
+            title="Prévia de como são os encontros online do GELA"
+            width="100%"
+            allow="autoplay; fullscreen"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <p class="video-showcase__fallback">
+          Caso o reprodutor de vídeo não carregue no seu navegador ou dispositivo,
+          <a
+            href="https://drive.google.com/file/d/1_BzfdF-5RkKuBWdt3mRyrBD8wYNW4IYR/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            assista diretamente no Google Drive (abre em nova aba)
+          </a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="gela-rodape"></div>
+
+  <script type="module" src="js/eventos.js"></script>
+</body>
+</html>

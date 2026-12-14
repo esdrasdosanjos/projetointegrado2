@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Estilos específicos da página Sobre (sobre.html)
+   ========================================================================== */
+
+.propositos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-32);
+  width: 100%;
+}
+
+.proposito-card {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-32) var(--space-24);
+  gap: var(--space-24);
+}
+
+.proposito-card__icon {
+  width: 72px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.proposito-card__title {
+  font-size: var(--fs-h3);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.proposito-card__desc {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+html.alto-contraste .proposito-card__icon {
+  background-color: #ffffff;
+  border-radius: var(--radius-control);
+  padding: 6px;
+}
+
+/* Diagrama cíclico de Metodologia */
+.ciclo-metodologia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-24);
+  width: 100%;
+}
+
+.ciclo-metodologia__palco {
+  position: relative;
+  width: 100%;
+  max-width: 1232px;
+  min-height: 500px;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(300px, 390px) minmax(220px, 1fr);
+  grid-template-rows: auto auto;
+  gap: var(--space-24);
+  align-items: center;
+}
+
+.ciclo-metodologia__anel {
+  grid-column: 2;
+  grid-row: 2;
+  position: relative;
+  width: 340px;
+  height: 310px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ciclo-metodologia__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--action-primary);
+}
+
+html.alto-contraste .ciclo-metodologia__svg {
+  color: #fdb714;
+}
+
+.ciclo-metodologia__centro {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 220px;
+  padding: var(--space-16);
+}
+
+.ciclo-metodologia__centro-titulo {
+  font-size: var(--fs-h3);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ciclo-metodologia__centro-sub {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin-top: var(--space-8);
+}
+
+.ciclo-etapa {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.ciclo-etapa--topo {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: center;
+  align-items: center;
+  max-width: 400px;
+  margin-inline: auto;
+}
+
+.ciclo-etapa--direita {
+  grid-column: 3;
+  grid-row: 2;
+  text-align: left;
+  align-items: flex-start;
+  align-self: end;
+  padding-bottom: var(--space-16);
+}
+
+.ciclo-etapa--esquerda {
+  grid-column: 1;
+  grid-row: 2;
+  text-align: right;
+  align-items: flex-end;
+  align-self: end;
+  padding-bottom: var(--space-16);
+}
+
+.ciclo-etapa__num {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ciclo-etapa__titulo {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ciclo-etapa__desc {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.ciclo-metodologia__nota {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+@media (max-width: 980px) {
+  .propositos-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+  }
+
+  .ciclo-metodologia__palco {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    min-height: auto;
+  }
+
+  .ciclo-etapa--topo,
+  .ciclo-etapa--direita,
+  .ciclo-etapa--esquerda,
+  .ciclo-metodologia__anel {
+    grid-column: 1;
+    grid-row: auto;
+    text-align: left;
+    align-items: flex-start;
+    max-width: 100%;
+    padding-bottom: 0;
+  }
+
+  .ciclo-etapa {
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-card);
+    padding: var(--space-24);
+    width: 100%;
+  }
+
+  .ciclo-metodologia__anel {
+    width: 100%;
+    height: auto;
+    padding: var(--space-16);
+    border: 1px dashed var(--border-control);
+    border-radius: var(--radius-card);
+    background-color: var(--surface-subtle);
+  }
+
+  .ciclo-metodologia__svg {
+    display: none;
+  }
+
+  .ciclo-metodologia__centro {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exibição do filme Macunaíma — Portfólio GELA</title>
+  <meta name="description" content="Detalhes da realização do GELA, registros fotográficos comentados e referências bibliográficas relacionadas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/paginas-internas.css">
+</head>
+<body data-pagina="portfolio">
+  <div id="gela-topo"></div>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Apresentação com retorno ao Portfólio -->
+    <section class="hero-interno hero-interno--compact" aria-labelledby="projeto-titulo">
+      <div class="container hero-interno__inner">
+        <a class="hero-interno__back" href="portfolio.html" aria-label="Voltar para a linha do tempo do portfólio">
+          <span aria-hidden="true">←</span>
+        </a>
+        <div class="hero-interno__content">
+          <p class="eyebrow">PORTFÓLIO</p>
+          <h1 id="projeto-titulo" class="hero-interno__title">Exibição do filme Macunaíma</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a atividade -->
+    <section class="interna-secao" aria-labelledby="projeto-subtitulo">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p id="projeto-eyebrow" class="eyebrow">SOBRE A ATIVIDADE</p>
+          <h2 id="projeto-subtitulo" class="section-title">Cinema brasileiro, corpo e identidade</h2>
+          <p id="projeto-descricao" class="section-description">
+            Sessão comentada de Macunaíma para discutir modernismo, performance e tecnologias da imagem.
+          </p>
+        </div>
+
+        <div id="projeto-tags" class="meta-pills" aria-label="Metadados da realização"></div>
+      </div>
+    </section>
+
+    <!-- Galeria com legenda acessível -->
+    <section class="interna-secao" aria-labelledby="titulo-galeria">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">GALERIA</p>
+          <h2 id="titulo-galeria" class="section-title">Alguns registros</h2>
+        </div>
+
+        <div id="projeto-galeria" class="galeria-grid"></div>
+      </div>
+    </section>
+
+    <!-- Referências relacionadas -->
+    <section class="interna-secao" aria-labelledby="titulo-rel-refs">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">PARA CONTINUAR</p>
+          <h2 id="titulo-rel-refs" class="section-title">Referências relacionadas</h2>
+        </div>
+
+        <div id="projeto-referencias" class="referencias-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="gela-rodape"></div>
+
+  <script type="module" src="js/portfolio-item.js"></script>
+</body>
+</html>

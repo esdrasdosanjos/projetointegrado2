@@ -1,0 +1,343 @@
+/* ==========================================================================
+   Estilos específicos de Acervo (acervo.html) e Detalhe da Referência (acervo-item.html)
+   ========================================================================== */
+
+/* Controles de filtro e busca (acervo.html) */
+.acervo-filtros {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  width: 100%;
+}
+
+.acervo-filtros__topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.acervo-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.acervo-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--size-target-min);
+  padding: var(--space-8) var(--space-16);
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid transparent;
+  border-radius: var(--radius-card);
+  font-family: inherit;
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.acervo-pill:hover {
+  background-color: var(--surface-card);
+  border-color: var(--border-subtle);
+}
+
+.acervo-pill[aria-pressed='true'] {
+  background-color: var(--surface-card);
+  border-color: var(--border-control);
+  font-weight: 700;
+}
+
+html.alto-contraste .acervo-pill[aria-pressed='true'] {
+  background-color: #fdb714;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+.acervo-campos {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) repeat(3, minmax(0, 1fr));
+  gap: var(--space-24);
+  width: 100%;
+}
+
+.acervo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.acervo-campo .gela-select {
+  width: 100%;
+}
+
+.acervo-campo__label {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.acervo-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.acervo-search-wrap__icon {
+  position: absolute;
+  left: var(--space-16);
+  color: var(--text-secondary);
+  pointer-events: none;
+  display: inline-flex;
+}
+
+.acervo-input {
+  width: 100%;
+  min-height: var(--size-target);
+  padding: var(--space-8) var(--space-16) var(--space-8) 48px;
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-card);
+  font-family: inherit;
+  font-size: var(--fs-body);
+  line-height: 1.5;
+}
+
+.acervo-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.acervo-filtros__rodape {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.acervo-chips-ativos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.acervo-contador {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.acervo-limpar-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-target-min);
+  padding: var(--space-8) var(--space-16);
+  background-color: var(--surface-card);
+  color: var(--action-primary);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-control);
+  font-family: inherit;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Detalhe da Referência (acervo-item.html)
+   ========================================================================== */
+.referencia-ficha-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 500px) minmax(0, 1fr);
+  gap: var(--space-64);
+  align-items: center;
+  width: 100%;
+}
+
+.referencia-capa-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: var(--space-24);
+}
+
+.referencia-capa-card__img {
+  width: 100%;
+  aspect-ratio: 5 / 6;
+  max-height: 600px;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.referencia-ficha-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-24);
+}
+
+.referencia-ficha-info__desc {
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.referencia-dl {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  width: 100%;
+}
+
+.referencia-dl__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.referencia-dl__row dt {
+  font-weight: 700;
+}
+
+.referencia-dl__row dd {
+  color: var(--text-secondary);
+}
+
+.referencia-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-16);
+}
+
+.btn-copiar-abnt {
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+}
+
+.btn-copiar-abnt:hover {
+  background-color: var(--surface-subtle);
+  border-color: var(--border-control);
+}
+
+html.alto-contraste .btn-copiar-abnt {
+  background-color: #000000;
+  color: #fdb714;
+  border-color: #ffffff;
+}
+
+/* Coluna editorial de Resumo, Nota Curatorial e ABNT */
+.referencia-ensaio {
+  max-width: 780px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.referencia-ensaio__bloco {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.referencia-ensaio__titulo {
+  font-size: var(--fs-h2);
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.referencia-ensaio__texto {
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+.referencia-abnt-box {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--action-primary);
+  border-radius: var(--radius-control);
+  padding: var(--space-24);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+html.alto-contraste .referencia-abnt-box {
+  border-left-color: #fdb714;
+}
+
+/* Leitor de PDF Embutido */
+.pdf-reader-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.pdf-reader-iframe {
+  width: 100%;
+  min-height: 750px;
+  height: 750px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  background-color: #ffffff;
+  display: block;
+}
+
+.pdf-fallback {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.pdf-fallback a {
+  color: var(--action-link);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1080px) {
+  .acervo-campos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .referencia-ficha-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-32);
+  }
+
+  .referencia-capa-card {
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 640px) {
+  .acervo-campos {
+    grid-template-columns: 1fr;
+  }
+
+  .pdf-reader-iframe {
+    min-height: 560px;
+    height: 560px;
+  }
+}

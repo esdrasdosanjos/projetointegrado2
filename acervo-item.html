@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A obra de arte na era de sua reprodutibilidade técnica — Acervo GELA</title>
+  <meta name="description" content="Ficha técnica, nota curatorial do GELA, citação ABNT e leitor de documento integrado para pesquisa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/paginas-internas.css">
+  <link rel="stylesheet" href="css/acervo.css">
+</head>
+<body data-pagina="acervo">
+  <div id="gela-topo"></div>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- Apresentação da Referência -->
+    <section class="hero-interno hero-interno--compact" aria-labelledby="ref-titulo">
+      <div class="container hero-interno__inner">
+        <a class="hero-interno__back" href="acervo.html" aria-label="Voltar para o acervo de referências">
+          <span aria-hidden="true">←</span>
+        </a>
+        <div class="hero-interno__content">
+          <p class="eyebrow">ACERVO</p>
+          <h1 id="ref-titulo" class="hero-interno__title">
+            A obra de arte na era de sua reprodutibilidade técnica
+          </h1>
+          <p id="ref-tipo-paginas" class="hero-interno__meta-row">Artigo · 18 páginas</p>
+          <p id="ref-subtitulo" class="hero-interno__lead">
+            O que a reprodução técnica faz com a obra de arte, com a aura e com a política da imagem.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ficha Técnica -->
+    <section class="interna-secao" aria-labelledby="titulo-ficha-tecnica">
+      <div class="container">
+        <div class="referencia-ficha-grid">
+          <div class="referencia-capa-card">
+            <img
+              id="ref-capa"
+              class="referencia-capa-card__img"
+              src="assets/images/livro-benjamin-capa.png"
+              alt="Capa do livro Magia e técnica, arte e política de Walter Benjamin"
+            >
+          </div>
+
+          <div class="referencia-ficha-info">
+            <div class="section-header">
+              <p class="eyebrow">DADOS DA OBRA</p>
+              <h2 id="titulo-ficha-tecnica" class="section-title">Ficha técnica</h2>
+            </div>
+
+            <p id="ref-ficha-texto" class="referencia-ficha-info__desc">
+              Edição brasileira em Magia e técnica, arte e política (Brasiliense, 1985), com tradução de Sergio Paulo Rouanet. Liberado para leitura, download e citação.
+            </p>
+
+            <dl class="referencia-dl">
+              <div class="referencia-dl__row">
+                <dt>Autor:</dt>
+                <dd id="ref-autor">Walter Benjamin</dd>
+              </div>
+              <div class="referencia-dl__row">
+                <dt>Ano de publicação:</dt>
+                <dd id="ref-ano">1936 (edição brasileira de 1985)</dd>
+              </div>
+              <div class="referencia-dl__row">
+                <dt>Área:</dt>
+                <dd id="ref-area">Teoria da arte, filosofia da técnica</dd>
+              </div>
+              <div class="referencia-dl__row">
+                <dt>Tags:</dt>
+                <dd id="ref-tags">reprodutibilidade, aura, fotografia, cinema</dd>
+              </div>
+            </dl>
+
+            <div class="referencia-acoes">
+              <a
+                id="btn-ler-completo"
+                class="btn btn--primary"
+                href="https://drive.google.com/file/d/1WGg83NFd_8j2SQWPGeG2rzbp53BxlkVg/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ler artigo completo <span aria-hidden="true">↗</span>
+                <span class="sr-only"> (abre em nova aba)</span>
+              </a>
+
+              <button id="btn-copiar-abnt" type="button" class="btn btn-copiar-abnt">
+                <span>Copiar Referência ABNT</span>
+              </button>
+            </div>
+            <p id="abnt-live" class="sr-only" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resumo, Nota Curatorial e Citação ABNT -->
+    <section class="interna-secao" aria-labelledby="titulo-resumo">
+      <div class="container">
+        <div class="referencia-ensaio">
+          <article class="referencia-ensaio__bloco">
+            <h2 id="titulo-resumo" class="referencia-ensaio__titulo">Resumo</h2>
+            <p id="ref-resumo" class="referencia-ensaio__texto">
+              Benjamin parte de uma constatação simples: a fotografia, o cinema e a imprensa permitem reproduzir uma obra de arte em qualquer lugar, quantas vezes for preciso.
+            </p>
+          </article>
+
+          <article class="referencia-ensaio__bloco">
+            <h2 class="referencia-ensaio__titulo">Nota Curatorial do Gela</h2>
+            <div id="ref-nota" class="referencia-ensaio__bloco"></div>
+          </article>
+
+          <article class="referencia-ensaio__bloco">
+            <h2 class="referencia-ensaio__titulo">Como citar (ABNT)</h2>
+            <blockquote id="texto-abnt" class="referencia-abnt-box">
+              BENJAMIN, Walter. A obra de arte na era de sua reprodutibilidade técnica. In: Magia e técnica, arte e política: ensaios sobre literatura e história da cultura. Tradução de Sergio Paulo Rouanet. São Paulo: Brasiliense, 1985. p. 165-196. (Obras escolhidas, v. 1).
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leitura embutida (Google Drive PDF Preview) -->
+    <section class="interna-secao" aria-labelledby="titulo-leitura-embutida">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">LEITURA EMBUTIDA</p>
+          <h2 id="titulo-leitura-embutida" class="section-title">Leia o artigo aqui, sem baixar nada</h2>
+          <p class="section-description">
+            O leitor carrega o PDF do ensaio na própria página, com download e tela cheia no topo do leitor. Funciona também no celular, sem sair do acervo.
+          </p>
+        </div>
+
+        <div class="pdf-reader-wrap">
+          <iframe
+            id="iframe-pdf"
+            class="pdf-reader-iframe"
+            src="https://drive.google.com/file/d/1WGg83NFd_8j2SQWPGeG2rzbp53BxlkVg/preview"
+            width="100%"
+            title="Leitor do documento: A obra de arte na era de sua reprodutibilidade técnica"
+            allow="autoplay"
+            loading="lazy"
+          ></iframe>
+
+          <p class="pdf-fallback">
+            Caso o leitor incorporado não carregue no seu navegador ou dispositivo,
+            <a
+              id="pdf-fallback-link"
+              href="https://drive.google.com/file/d/1WGg83NFd_8j2SQWPGeG2rzbp53BxlkVg/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              abra o documento diretamente no Google Drive (abre em nova aba)
+            </a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Referências relacionadas -->
+    <section class="interna-secao" aria-labelledby="titulo-continue-lendo">
+      <div class="container interna-secao__inner">
+        <div class="section-header">
+          <p class="eyebrow">CONTINUE LENDO</p>
+          <h2 id="titulo-continue-lendo" class="section-title">Referências relacionadas</h2>
+          <p class="section-description">
+            Obras que o grupo lê junto com este ensaio: o mesmo debate sobre imagem e técnica, em outros suportes.
+          </p>
+        </div>
+
+        <div id="ref-relacionadas" class="referencias-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="gela-rodape"></div>
+
+  <script type="module" src="js/acervo-item.js"></script>
+</body>
+</html>
