@@ -1,0 +1,349 @@
+/* ==========================================================================
+   Estilos exclusivos das páginas de apoio:
+   acessibilidade.html, contribuir.html e 404.html
+   ========================================================================== */
+
+/* Cabeçalho interno (Apresentação) */
+.hero-interno {
+  background-color: var(--surface-subtle);
+  padding: 52px 0;
+}
+
+.hero-interno--404 {
+  padding: var(--space-64) 0;
+}
+
+.hero-interno__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-16);
+}
+
+.hero-interno__back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--size-target-min);
+  min-height: var(--size-target-min);
+  margin-left: -10px;
+  margin-top: -6px;
+  border-radius: var(--radius-control);
+  font-size: var(--fs-h2);
+  line-height: 1;
+  font-weight: 700;
+  color: var(--action-primary);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.hero-interno__back:hover {
+  background-color: var(--surface-card);
+}
+
+.hero-interno__content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.hero-interno__content--404 {
+  gap: var(--space-16);
+}
+
+.hero-interno__title {
+  font-size: var(--fs-hero-interno);
+  line-height: 1.05;
+  letter-spacing: -1.4px;
+  font-weight: 700;
+  color: var(--text-primary);
+  max-width: 940px;
+}
+
+.hero-interno__lead {
+  font-size: var(--fs-lead-interno);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-secondary);
+  max-width: 760px;
+}
+
+/* Seções de conteúdo de apoio */
+.apoio-secao {
+  background-color: var(--surface-page);
+  padding: var(--space-64) 0;
+}
+
+.apoio-secao--404 {
+  background-color: var(--superficie-404);
+}
+
+.apoio-secao__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.apoio-secao__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  max-width: 820px;
+}
+
+.apoio-secao__header--404 {
+  gap: 10px;
+}
+
+.apoio-secao__titulo {
+  font-size: var(--fs-h2);
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Acessibilidade (acessibilidade.html)
+   ========================================================================== */
+.recursos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.recurso-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  min-height: 76px;
+  padding: var(--space-16);
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.recurso-card__icon {
+  width: 20px;
+  height: 20px;
+  color: var(--action-primary);
+  flex-shrink: 0;
+}
+
+.recurso-card__text {
+  font-size: var(--fs-body);
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.barreira-secao {
+  background-color: var(--surface-page);
+  padding: var(--space-64) 0;
+}
+
+.barreira-banner {
+  background-color: var(--action-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: var(--space-32);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-24);
+  color: var(--text-inverse);
+}
+
+html.alto-contraste .barreira-banner {
+  background-color: var(--hc-surface-card);
+  color: var(--hc-text-primary);
+  border: 2px solid var(--hc-border-subtle);
+}
+
+.barreira-banner__texto {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.barreira-banner__titulo {
+  font-size: var(--fs-h2);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.barreira-banner__desc {
+  font-size: calc(0.9375rem * var(--font-scale)); /* 15px do Figma */
+  line-height: 1.55;
+}
+
+.barreira-banner__cta {
+  background-color: var(--text-inverse);
+  color: var(--text-primary);
+  border-color: var(--border-control);
+}
+
+.barreira-banner__cta:hover {
+  background-color: var(--surface-subtle);
+}
+
+html.alto-contraste .barreira-banner__cta {
+  background-color: #000000;
+  color: #fdb714;
+  border-color: #ffffff;
+}
+
+/* ==========================================================================
+   Como Contribuir (contribuir.html)
+   ========================================================================== */
+.contribuicao-secao__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-32);
+}
+
+.contribuicao-secao__titulo {
+  font-size: var(--fs-h2);
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+  max-width: 820px;
+}
+
+.contribuicao-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: var(--space-16);
+  width: 100%;
+}
+
+.contribuicao-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  width: 250px;
+  min-height: 219px;
+  padding: var(--space-48) var(--space-24);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-16);
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.contribuicao-card:hover {
+  border-color: var(--action-primary);
+  box-shadow: var(--shadow-elevated);
+  transform: translateY(-2px);
+}
+
+.contribuicao-card__icon {
+  width: 48px;
+  height: 48px;
+  color: var(--action-primary);
+  flex-shrink: 0;
+}
+
+.contribuicao-card__label {
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   Erro 404 (404.html)
+   ========================================================================== */
+.erro-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  max-width: 700px;
+  width: 100%;
+  padding: var(--space-32);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-16);
+}
+
+.erro-card__topo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.erro-card__mascote {
+  width: 82px;
+  height: 83px;
+  flex-shrink: 0;
+}
+
+.erro-card__codigo {
+  font-size: calc(4.25rem * var(--font-scale)); /* 68px do Figma */
+  line-height: 1;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.erro-card__desc {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.erro-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-16);
+}
+
+.erro-card__btn-sec {
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
+   Responsividade das Páginas de Apoio
+   ========================================================================== */
+@media (max-width: 768px) {
+  .hero-interno,
+  .hero-interno--404,
+  .apoio-secao,
+  .barreira-secao {
+    padding: var(--space-48) 0;
+  }
+
+  .hero-interno__title {
+    font-size: calc(2rem * var(--font-scale));
+    letter-spacing: -0.6px;
+  }
+
+  .recursos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .barreira-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contribuicao-card {
+    width: 100%;
+    max-width: 340px;
+    min-height: 180px;
+    padding: var(--space-32) var(--space-24);
+  }
+}
