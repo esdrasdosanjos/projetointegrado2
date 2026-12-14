@@ -1,5 +1,7 @@
 
-/* Configurações gerais */
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
 
 * {
     margin: 0;
@@ -9,62 +11,104 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f8f7ed;
+    background-color: #f5f2e8;
     color: #263b3c;
+    overflow-x: hidden;
 }
 
-/* Cabeçalho */
-.cabecalho {
-    background-color: #173e63;
-    padding: 25px 7%;
-    color: white;
+a {
+    text-decoration: none;
 }
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    background-color: #eaf2ee;
+    color: #173e63;
+    border-top: 22px solid #173e63;
+}
+
+/* Navegação */
 
 .topo {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 35px;
+    padding: 20px 4%;
+    gap: 20px;
+    background-color: #ffffff;
 }
 
 .logo {
     font-size: 25px;
     font-weight: bold;
     letter-spacing: 2px;
+    color: #173e63;
+    flex-shrink: 0;
 }
+
+/* Menu */
 
 .menu {
     display: flex;
-    gap: 22px;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .menu a {
-    color: white;
-    text-decoration: none;
-    font-size: 13px;
+    color: #52636a;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.menu a:hover {
+    color: #173e63;
 }
 
 .menu a.ativo {
-    color: #e9c46a;
+    color: #173e63;
     font-weight: bold;
-    border-bottom: 2px solid #e9c46a;
+    border-bottom: 2px solid #173e63;
     padding-bottom: 5px;
 }
 
+/* Título */
+
+.titulo-pagina {
+    padding: 25px 4% 28px;
+    background-color: #eaf2ee;
+}
+
 .titulo-pagina h1 {
-    font-size: 36px;
-    margin-bottom: 10px;
+    font-size: 30px;
+    color: #173e63;
+    margin-bottom: 8px;
 }
 
 .titulo-pagina p {
-    font-size: 15px;
-    color: #e0e7eb;
+    font-size: 12px;
+    color: #687474;
+    line-height: 1.6;
+    max-width: 650px;
 }
 
-/* Seção de pesquisadores */
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+main {
+    background-color: #f5f2e8;
+}
 
 .pesquisadores {
-    padding: 55px 7%;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 35px 4% 45px;
 }
 
 .categoria {
@@ -72,102 +116,122 @@ body {
     letter-spacing: 1px;
     margin-bottom: 8px;
     font-weight: bold;
+    color: #687474;
 }
 
 .pesquisadores h2 {
-    font-size: 25px;
-    margin-bottom: 25px;
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+    color: #263b3c;
 }
 
-/* Texto de apresentação dos pesquisadores */
-.descricao-pesquisadores {
-    font-size: 14px;
-    line-height: 1.7;
-    color: #687474;
-    max-width: 650px;
-    margin-bottom: 30px;
-}
-
-/* Organização dos cartões */
+/* =====================================
+   CARTÕES DOS PESQUISADORES
+===================================== */
 
 .lista-pesquisadores {
+    width: 100%;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    max-width: 1100px;
-}
 
-/* Cartão individual */
+    /* Duas colunas, como no Figma */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+}
 
 .card-pesquisador {
-    background-color: #ffffff;
-    border-radius: 10px;
-    padding: 25px;
+    width: 100%;
+    min-width: 0;
+    min-height: 150px;
+
     display: flex;
+    flex-direction: row;
     align-items: center;
-    gap: 22px;
-    min-height: 190px;
+
+    gap: 16px;
+    padding: 15px;
+
+    background-color: #ffffff;
     border: 1px solid #e8e7df;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
-    transition: transform 0.3s ease;
+    border-radius: 5px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
 }
 
-.card-pesquisador:hover {
-    transform: translateY(-4px);
-}
+/* =====================================
+   FOTOGRAFIAS
+===================================== */
+
 .foto-pesquisador {
-    width: 120px;
+    width: 115px;
+    height: 115px;
+
     flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Remove os círculos decorativos */
+
+.foto-pesquisador::before {
+    display: none;
+    content: none;
 }
 
 .foto-pesquisador img {
-    width: 120px;
-    height: 120px;
+    display: block;
+
+    width: 110px;
+    height: 110px;
+
     object-fit: cover;
     object-position: center;
+
     border-radius: 50%;
 }
 
-/* Informações */
+/* =====================================
+   INFORMAÇÕES
+===================================== */
 
 .informacoes {
     flex: 1;
-}
-
-.informacoes span {
-    display: inline-block;
-    font-size: 10px;
-    font-weight: bold;
-    color: #173e63;
-    background-color: #eaf0f3;
-    padding: 5px 9px;
-    border-radius: 4px;
-    letter-spacing: 1px;
+    min-width: 0;
 }
 
 .informacoes h3 {
-    font-size: 19px;
-    margin: 9px 0;
-    color: #173e63;
+    font-size: 17px;
+    color: #263b3c;
+    margin-bottom: 8px;
 }
 
 .informacoes p {
-    font-size: 13px;
+    font-size: 11px;
     line-height: 1.6;
     color: #737b77;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
-/* Botão do currículo */
+/* =====================================
+   BOTÃO DO CURRÍCULO
+===================================== */
 
 .botao-lattes {
     display: inline-block;
+
     background-color: #173e63;
-    color: white;
-    text-decoration: none;
-    padding: 10px 15px;
-    border-radius: 5px;
-    font-size: 11px;
+    color: #ffffff;
+
+    padding: 9px 12px;
+
+    border-radius: 4px;
+
+    font-size: 10px;
+    font-weight: bold;
+
     transition: background-color 0.3s ease;
 }
 
@@ -175,52 +239,154 @@ body {
     background-color: #28577f;
 }
 
-/* Adaptação para celulares */
+/* =====================================
+   RODAPÉ
+===================================== */
 
-@media (max-width: 700px) {
+.rodape {
+    background-color: #173e63;
+    color: #ffffff;
+
+    padding: 30px 4% 18px;
+    margin-top: 0;
+}
+
+.rodape-conteudo {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 35px;
+
+    padding-bottom: 22px;
+}
+
+.rodape h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.rodape h3 {
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.rodape p,
+.rodape a {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #e0e7eb;
+}
+
+.rodape-links,
+.rodape-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.rodape-inferior {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Redes sociais */
+
+.redes-sociais {
+    display: flex;
+    gap: 8px;
+}
+
+.redes-sociais a {
+    width: 25px;
+    height: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    font-size: 8px;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+/* Celulares */
+
+@media (max-width: 600px) {
+
+    .topo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 26px;
+    }
+
+    .pesquisadores {
+        padding: 30px 5%;
+    }
+
+    .pesquisadores h2 {
+        font-size: 19px;
+    }
+
+    /* Uma coluna somente em celulares */
 
     .lista-pesquisadores {
         grid-template-columns: 1fr;
     }
 
     .card-pesquisador {
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 15px;
+        flex-direction: row;
+        gap: 12px;
+        padding: 12px;
     }
 
     .foto-pesquisador {
-    width: 85px;
+        width: 90px;
+        height: 90px;
     }
 
     .foto-pesquisador img {
-    width: 85px;
-    height: 85px;
+        width: 85px;
+        height: 85px;
     }
 
-    .cabecalho h1 {
-        font-size: 28px;
-    }
-
-     /* Ajustes do cabeçalho para celulares */
-    .topo {
-        flex-direction: column;
-        align-items: flex-start;
+    .rodape-conteudo {
+        grid-template-columns: 1fr 1fr;
         gap: 20px;
     }
 
-    .menu {
-        flex-wrap: wrap;
-        gap: 12px;
+    .rodape-identidade {
+        grid-column: 1 / -1;
     }
 
-    .titulo-pagina h1 {
-        font-size: 28px;
+}
+
+/* Acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
     }
 
-    .rodape {
-        padding: 30px 5%;
-    }
 }
 /* Rodapé da página */
 .rodape {
